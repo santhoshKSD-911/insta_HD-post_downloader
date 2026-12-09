@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block title %}Insta Post Downloader HD – Save permitted public media{% endblock %}
+{% block content %}
+<section class="hero"><div class="eyebrow">FAST • SIMPLE • MOBILE FRIENDLY</div><h1>Insta Post Downloader <em>HD</em></h1><p class="lead">A simple, best-effort tool for saving accessible public Instagram photos, videos, and carousel items that you own or have permission to use.</p>
+<form method="post" class="download">
+<label for="url">Instagram post or Reel link</label>
+<div class="inputrow"><input id="url" name="url" type="url" placeholder="https://www.instagram.com/p/..." required><button type="submit">Download</button></div>
+<label for="mode" class="mode-label">Carousel download option</label>
+<select id="mode" name="mode" class="mode-select">
+<option value="selected">Download selected item (uses img_index, or first item)</option>
+<option value="all">Download all accessible carousel items (ZIP)</option>
+</select>
+<small>For a carousel link containing img_index=4, selected-item mode attempts item 4. All-items mode returns accessible items in a ZIP. Public links only; availability depends on Instagram access.</small>
+</form>
+<div class="trust"><span>✦ No intentional re-encoding</span><span>✦ Best available source quality when accessible</span><span>✦ No private-account access</span></div></section>
+<!-- Ad placement: only add an approved AdSense unit here, with clear spacing from the download form. -->
+<section class="content"><h2>How to use the downloader</h2><div class="steps"><article><b>01</b><h3>Copy a link</h3><p>Open a public Instagram post or Reel and copy its URL.</p></article><article><b>02</b><h3>Paste the URL</h3><p>Paste the link in the box above and submit it.</p></article><article><b>03</b><h3>Save if available</h3><p>If Instagram allows access, your browser will receive the media file.</p></article></div>
+<h2>Use content responsibly</h2><p>Only download content you created, own, or have permission to save. Respect creators’ rights, privacy, and Instagram’s terms. This tool cannot access private posts or bypass login, age, or other access restrictions.</p>
+<h2>Frequently asked questions</h2><details><summary>Can I download private Instagram posts?</summary><p>No. This website does not access private accounts or bypass access controls.</p></details><details><summary>Will every public link work?</summary><p>No. Instagram may change its systems, require login, rate-limit requests, or block automated retrieval. This is a best-effort tool.</p></details><details><summary>Does the website change video quality?</summary><p>The tool requests the best available source format and does not intentionally re-encode media. The source quality and format depend on what Instagram makes accessible.</p></details><details><summary>Can I repost downloaded media?</summary><p>Not unless you own it or have permission and any other required rights. Downloading does not transfer copyright.</p></details></section>
+{% endblock %}

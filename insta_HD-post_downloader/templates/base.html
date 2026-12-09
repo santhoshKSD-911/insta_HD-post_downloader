@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Insta Post Downloader HD: a simple guide and best-effort tool for saving Instagram media you own or have permission to use.">
+<title>{% block title %}Insta Post Downloader HD{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!-- AdSense: after approval, paste the official site-wide AdSense script here. Do not use a placeholder publisher ID. -->
+</head><body>
+<div class="cinematic-bg" aria-hidden="true"><span class="orb orb-one"></span><span class="orb orb-two"></span><span class="orb orb-three"></span><span class="light-streak streak-one"></span><span class="light-streak streak-two"></span><span class="particle-field"></span></div>
+<header class="top"><a class="brand" href="/">INSTA <span>POST DOWNLOADER HD</span></a><nav><a href="/">Home</a><a href="/guides">Guides</a><a href="/about">About</a><a href="/contact">Contact</a></nav></header>
+<main>{% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}{% for category,message in messages %}<div class="notice {{category}}">{{message}}</div>{% endfor %}{% endif %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer><div class="footlinks"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/copyright">Copyright</a><a href="/guides">Guides</a></div><p>Independent utility website. Not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p><small>© 2026 Insta Post Downloader HD</small></footer></body></html>
