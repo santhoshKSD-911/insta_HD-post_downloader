@@ -261,7 +261,13 @@ def guide_photos():
 def guide_reels():
     return render_template("guide_reels.html")
 
-
+@app.route("/ads.txt")
+def ads_txt():
+    return send_file(
+        os.path.join(app.root_path, "ads.txt"),
+        mimetype="text/plain"
+    )
+    
 if __name__ == "__main__":
     app.run(
         host="0.0.0.0",
