@@ -268,7 +268,20 @@ def ads_txt():
         mimetype="text/plain"
     )
     
-if __name__ == "__main__":
+@app.route("/sitemap.xml")
+def sitemap():
+    xml = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://insta-hd-post-downloader.onrender.com/</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/about</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/contact</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/privacy</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/terms</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/copyright</loc></url>
+<url><loc>https://insta-hd-post-downloader.onrender.com/guides</loc></url>
+</urlset>"""
+    return xml, 200, {"Content-Type": "application/xml; charset=utf-8"}
+    if __name__ == "__main__":
     app.run(
         host="0.0.0.0",
         port=int(os.environ.get("PORT", 5000)),
