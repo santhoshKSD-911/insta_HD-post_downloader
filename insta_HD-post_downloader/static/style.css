@@ -5,8 +5,13 @@
 
 
 /* Animated cinematic atmosphere */
-body{position:relative;isolation:isolate;background:#070711;overflow-x:hidden}
-.cinematic-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:
+body{
+    position:relative;
+    min-height:100vh;
+    background:#070711;
+    overflow-x:hidden;
+}
+.cinematic-bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:
  radial-gradient(ellipse at 15% 15%,rgba(116,52,220,.20),transparent 38%),
  radial-gradient(ellipse at 88% 25%,rgba(255,54,153,.13),transparent 34%),
  radial-gradient(ellipse at 50% 100%,rgba(48,40,130,.20),transparent 45%),
