@@ -8,28 +8,34 @@
 
     <meta name="google-site-verification" content="d8ultz6cfCIJoRTs6qB_Kwqsw5z25IiXggwPvRBd4pQ">
 
+    <meta name="theme-color" content="#070711">
+
     <title>{% block title %}Insta Post Downloader HD{% endblock %}</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=2">
 </head>
 
 <body>
 
+    <!-- Cinematic animated background -->
     <div class="cinematic-bg" aria-hidden="true">
         <span class="orb orb-one"></span>
         <span class="orb orb-two"></span>
         <span class="orb orb-three"></span>
+
         <span class="light-streak streak-one"></span>
         <span class="light-streak streak-two"></span>
+
         <span class="particle-field"></span>
     </div>
 
+    <!-- Website header -->
     <header class="top">
         <a class="brand" href="/">
             INSTA <span>POST DOWNLOADER HD</span>
         </a>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="/">Home</a>
             <a href="/guides">Guides</a>
             <a href="/about">About</a>
@@ -37,11 +43,14 @@
         </nav>
     </header>
 
+    <!-- Main website content -->
     <main>
         {% with messages = get_flashed_messages(with_categories=true) %}
             {% if messages %}
                 {% for category, message in messages %}
-                    <div class="notice {{ category }}">{{ message }}</div>
+                    <div class="notice {{ category }}">
+                        {{ message }}
+                    </div>
                 {% endfor %}
             {% endif %}
         {% endwith %}
@@ -49,6 +58,7 @@
         {% block content %}{% endblock %}
     </main>
 
+    <!-- Website footer -->
     <footer>
         <div class="footlinks">
             <a href="/about">About</a>
